@@ -23,7 +23,7 @@ fluidPage(
     checkboxInput("nonnegative", "Check this box if you quantity of interest is limited at zero (cannot take negative values)", FALSE),
     layout_columns( 
       card(
-        p(em("Double click to enter your values"), style = "color: #0066cc; font-size: 14px;"),
+        p(em("Double click to enter your values. Enter value in a cell and then click somewhere else in table to leave the cell."), style = "color: #0066cc; font-size: 14px;"),
         DTOutput("table", fill = FALSE, width = "100%")
       ),
       col_widths = c("100%")

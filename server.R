@@ -17,7 +17,8 @@ function(input, output, session) {
   table_data <- reactiveVal(data.frame(
     label = c("L", "Q1", "M", "Q3", "U"), 
     probability = c(0.01, 0.25, 0.5, 0.75, 0.99), 
-    value = c(-3, -1, 0, 1, 3) #rep("",5) start with empty cells - doesnt work
+    value = c(10, 18, 20, 30, 100)
+    #value = c(-3, -1, 0, 1, 3) #rep("",5) start with empty cells - doesnt work
   ))
   
   output$table <- 

@@ -5,7 +5,7 @@ account: rposqe-ullrika-sahlin
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 16929506
-bundleId: 11774812
+bundleId: 11788537
 url: https://rposqe-ullrika-sahlin.shinyapps.io/continuous_quartile/
 version: 1
 asMultiple: FALSE
